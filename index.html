@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#18251f">
+  <title>Adventskalender</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="page-shell">
+    
+    <section class="map-section" aria-labelledby="map-heading">
+      <div class="section-heading">
+        <div><p class="section-kicker">GÅRDEN, SÅ HÄR LÅNGT</p><h2 id="map-heading">Hitta dagens lucka</h2></div>
+        <div class="map-instruction"><span class="map-dot"></span> Dra eller scrolla för att utforska kartan</div>
+      </div>
+      <div class="map-frame" aria-label="Rullningsbar illustration av Hagansätras tomt">
+        <div class="map-artboard">
+          <img class="plot-image" src="images/plot-map.png" alt="Illustrerad överblick över Hagansätra med hus, härbre, gräshustak och trädgårdsland">
+          <div id="covers" class="covers" aria-label="Adventskalenderns luckor"></div>
+        </div>
+      </div>
+    </section>
+
+    
+  </main>
+
+  <dialog id="entry-dialog" class="entry-dialog" aria-labelledby="entry-title">
+    <button class="close-button" type="button" aria-label="Stäng anteckningen">×</button>
+    <div class="entry-image-wrap"><img id="entry-image" src="" alt=""></div>
+    <article class="entry-content">
+      <div class="entry-date"><span id="entry-number"></span><span class="entry-date-line"></span><span id="entry-date"></span></div>
+      <h2 id="entry-title"></h2>
+      <p id="entry-text"></p>
+    </article>
+  </dialog>
+
+  <script src="js/entries.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
