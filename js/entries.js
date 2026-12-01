@@ -9,5 +9,14 @@ window.adventEntries = [
     image: "images/day-01-gnomy.png",
     alt: "Gnomy poserar med en stor skiftnyckel i ett mörkt timmerrum",
     position: { left: 10, top: 27 }
-  }
+  },
+  {
+    number: 2,
+    date: "2 december",
+    title: "Städa i härbret",
+    text: "Jag städar i härbret,\n så allt blir nästan rätt...",
+    image: "images/02.png",
+    alt: "Gnomy städar",
+    position: { left: 40, top: 75 }
+  }  
 ];
