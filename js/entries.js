@@ -18,5 +18,43 @@ window.adventEntries = [
     image: "images/02.png",
     alt: "Gnomy städar",
     position: { left: 40, top: 75 }
-  }  
+  },
+  {
+    number: 3,
+    date: "3 december",
+    title: "Sota",
+    text: "Upp ur skorstenen,\n sticker endast skor o benen...",
+    image: "images/03.png",
+    alt: "Gnomy sotar",
+    position: { left: 40, top: 15 }
+  }/*,  
+
+  {
+    number: 4,
+    date: "4 december",
+    title: "Paddan",
+    text: "Paddan drömmer en saga,\n där den ligger i dvala.\n Tomten huvudkudden framtaga.",
+    image: "images/04.png",
+    alt: "Paddan sover",
+    position: { left: 58, top: 68 }
+  },
+  {
+    number: 5,
+    date: "5 december",
+    title: "Dörren",
+    text: "I’ve got a bolt to mend the door;\nI found its nut upon the floor.",
+    image: "images/05.png",
+    alt: "Dörren",
+    position: { left: 25, top: 33 }
+  },
+  {
+    number: 6,
+    date: "6 december",
+    title: "Trädfällning",
+    text: "Jag träden fälla,\n annars i husen de smälla.",
+    image: "images/06.png",
+    alt: "Dörren",
+    position: { left: 95, top: 25 }
+  }
+*/
 ];
