@@ -27,7 +27,7 @@ window.adventEntries = [
     image: "images/03.png",
     alt: "Gnomy sotar",
     position: { left: 40, top: 15 }
-  }/*,  
+  },  
 
   {
     number: 4,
@@ -37,7 +37,7 @@ window.adventEntries = [
     image: "images/04.png",
     alt: "Paddan sover",
     position: { left: 58, top: 68 }
-  },
+  }/*,
   {
     number: 5,
     date: "5 december",
@@ -53,8 +53,44 @@ window.adventEntries = [
     title: "Trädfällning",
     text: "Jag träden fälla,\n annars i husen de smälla.",
     image: "images/06.png",
-    alt: "Dörren",
+    alt: "Träd",
     position: { left: 95, top: 25 }
+  },
+  {
+    number: 7,
+    date: "7 december",
+    title: "Målning",
+    text: "Jag målar medan jag skrålar!",
+    image: "images/07.png",
+    alt: "Badrummet",
+    position: { left: 4, top: 22 }
+  },
+  {
+    number: 8,
+    date: "8 december",
+    title: "",
+    text: "",
+    image: "images/08.png",
+    alt: "",
+    position: { left: 4, top: 22 }
+  },
+  {
+    number: 9,
+    date: "9 december",
+    title: "",
+    text: "",
+    image: "images/09.png",
+    alt: "",
+    position: { left: 4, top: 22 }
+  },
+  {
+    number: 10,
+    date: "10 december",
+    title: "",
+    text: "",
+    image: "images/10.png",
+    alt: "",
+    position: { left: 4, top: 22 }
   }
 */
 ];
