@@ -55,7 +55,7 @@ window.adventEntries = [
     image: "images/06.png",
     alt: "Träd",
     position: { left: 95, top: 25 }
-  }/*,
+  },
   {
     number: 7,
     date: "7 december",
@@ -64,7 +64,7 @@ window.adventEntries = [
     image: "images/07.png",
     alt: "Badrummet",
     position: { left: 4, top: 22 }
-  },
+  }/*,
   {
     number: 8,
     date: "8 december",
