@@ -64,16 +64,16 @@ window.adventEntries = [
     image: "images/07.png",
     alt: "Badrummet",
     position: { left: 4, top: 22 }
-  }/*,
+  },
   {
     number: 8,
     date: "8 december",
-    title: "",
-    text: "",
+    title: "Prydnader",
+    text: 'Med granris jag pyntar.\n"Hå hå, så vackert"\njag sen grymtar,',
     image: "images/08.png",
     alt: "",
-    position: { left: 4, top: 22 }
-  },
+    position: { left: 57, top: 40 }
+  }/*,
   {
     number: 9,
     date: "9 december",
