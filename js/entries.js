@@ -73,16 +73,16 @@ window.adventEntries = [
     image: "images/08.png",
     alt: "",
     position: { left: 57, top: 40 }
-  }/*,
+  },
   {
     number: 9,
     date: "9 december",
-    title: "",
-    text: "",
+    title: "Lampa",
+    text: "För mig\ngick det upp ett ljus,\ni mitt hus",
     image: "images/09.png",
     alt: "",
-    position: { left: 4, top: 22 }
-  },
+    position: { left: 40, top: 25 }
+  }/*,
   {
     number: 10,
     date: "10 december",
