@@ -82,15 +82,15 @@ window.adventEntries = [
     image: "images/09.png",
     alt: "",
     position: { left: 40, top: 25 }
-  }/*,
+  },
   {
     number: 10,
     date: "10 december",
-    title: "",
-    text: "",
+    title: "Trä-ning",
+    text: "Hej och hå, såga på,\nstocken delas i två.",
     image: "images/10.png",
     alt: "",
-    position: { left: 4, top: 22 }
+    position: { left: 30, top: 70 }
   }
-*/
+/*  */
 ];
