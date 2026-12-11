@@ -91,6 +91,15 @@ window.adventEntries = [
     image: "images/10.png",
     alt: "",
     position: { left: 30, top: 70 }
+  },
+  {
+    number: 11,
+    date: "11 december",
+    title: "Möbler",
+    text: "Bärsäsongen är inte över.\nNu bär jag möbler,\ntocken man sitter på o sôver.",
+    image: "images/11.png",
+    alt: "",
+    position: { left: 20, top: 50 }
   }
 /*  */
 ];
