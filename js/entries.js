@@ -109,6 +109,15 @@ window.adventEntries = [
     image: "images/12.png",
     alt: "",
     position: { left: 50, top: 20 }
+  },
+  {
+    number: 13,
+    date: "13 december",
+    title: "Hunden",
+    text: "Mys med hund\nhinner bara en liten stund.",
+    image: "images/13.png",
+    alt: "",
+    position: { left: 50, top: 30 }
   }
 /*  */
 ];
