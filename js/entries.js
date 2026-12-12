@@ -105,7 +105,7 @@ window.adventEntries = [
     number: 12,
     date: "12 december",
     title: "Fika",
-    text: "Brasa och fika\ndet är\nen paus i att spika!",
+    text: "Brasa och fika\ndet ären paus\ni att spika!",
     image: "images/12.png",
     alt: "",
     position: { left: 50, top: 20 }
