@@ -118,6 +118,16 @@ window.adventEntries = [
     image: "images/13.png",
     alt: "",
     position: { left: 50, top: 30 }
+  },
+  {
+    number: 14,
+    date: "14 december",
+    title: "Snickra",
+    text: "Alltid är det nåt att göra:\n Snickra, skruva eller omröra!",
+    image: "images/14.png",
+    alt: "",
+    position: { left: 40, top: 66 }
   }
+  
 /*  */
 ];
