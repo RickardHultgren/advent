@@ -128,6 +128,16 @@ window.adventEntries = [
     alt: "",
     position: { left: 40, top: 66 }
   }
-  
+,
+  {
+    number: 15,
+    date: "15 december",
+    title: "Plantering-planering",
+    text: "Vad ska jag till våren plantera?\n Nej, nu måste jag planera!",
+    image: "images/15.png",
+    alt: "",
+    position: { left: 70, top: 85 }
+  }
+    
 /*  */
 ];
