@@ -145,7 +145,7 @@ window.adventEntries = [
     text: "Undersöka vattnet med kemi,\nså det inte växer nåt däri.",
     image: "images/16.png",
     alt: "",
-    position: { left: 70, top: 85 }
+    position: { left: 20, top: 20 }
   }
 
     
