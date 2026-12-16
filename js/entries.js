@@ -137,7 +137,17 @@ window.adventEntries = [
     image: "images/15.png",
     alt: "",
     position: { left: 70, top: 85 }
+  },
+  {
+    number: 16,
+    date: "16 december",
+    title: "Vatten",
+    text: "Undersöka vattnet med kemi,\nså det inte växer nåt däri.",
+    image: "images/16.png",
+    alt: "",
+    position: { left: 70, top: 85 }
   }
+
     
 /*  */
 ];
