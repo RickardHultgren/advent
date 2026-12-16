@@ -146,7 +146,17 @@ window.adventEntries = [
     image: "images/16.png",
     alt: "",
     position: { left: 20, top: 20 }
+  },
+  {
+    number: 17,
+    date: "17 december",
+    title: "Skotta",
+    text: "Ska jag skotta snö,\neller vänta på tö?",
+    image: "images/17.png",
+    alt: "",
+    position: { left: 20, top: 80 }
   }
+
 
     
 /*  */
