@@ -168,7 +168,7 @@ window.adventEntries = [
   {
     number: 19,
     date: "19 december",
-    title: "Sortera",
+    title: "Meka",
     text: "Att meka,\när nästan som\natt leka.",
     image: "images/19.png",
     alt: "",
