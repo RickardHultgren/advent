@@ -182,7 +182,19 @@ window.adventEntries = [
     image: "images/20.png",
     alt: "",
     position: { left: 77, top: 60 }
+  },
+  {
+    number: 21,
+    date: "21 december",
+    title: "Loftet",
+    text: "Vare på lofte'\no medidetere ofte!",
+    image: "images/21.png",
+    alt: "",
+    position: { left: 30, top: 15 }
   }
+
+
+
 
 
 
