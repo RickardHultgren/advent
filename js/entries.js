@@ -173,6 +173,15 @@ window.adventEntries = [
     image: "images/19.png",
     alt: "",
     position: { left: 80, top: 40 }
+  },
+  {
+    number: 20,
+    date: "20 december",
+    title: "Eftertanke",
+    text: "Tänka efter före,\ndä' ä' va' en bör göre!",
+    image: "images/20.png",
+    alt: "",
+    position: { left: 77, top: 60 }
   }
 
 
