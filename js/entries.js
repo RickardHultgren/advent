@@ -191,7 +191,23 @@ window.adventEntries = [
     image: "images/21.png",
     alt: "",
     position: { left: 30, top: 15 }
+  },
+  {
+    number: 22,
+    date: "22 december",
+    title: "Katten",
+    text: "Om vintern blir det lätt fruset,\nså katten vill att\njag blir färdig med huset!",
+    image: "images/22.png",
+    alt: "",
+    position: { left: 77, top: 50 }
   }
+
+
+
+
+
+
+
 
 
 
