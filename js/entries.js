@@ -213,8 +213,8 @@ window.adventEntries = [
   {
     number: 24,
     date: "24 december",
-    title: "Köket",
-    text: "God Jul!\n",
+    title: "God Jul!",
+    text: "\n",
     image: "images/24.png",
     alt: "",
 	position: { left: 40, top: 50 }
